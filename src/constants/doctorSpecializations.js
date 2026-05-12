@@ -1,30 +1,30 @@
 /**
- * Allowed doctor medical specializations (signup + profile updates).
- * Keep in sync with frontend: perscriptofrontend/.../HomeConstants.js → DOCTOR_SIGNUP_SPECIALIZATIONS
+ * Allowed worker trade / service categories (signup + profile updates).
+ * Keep in sync with frontend: PerscriptoFrontend/.../HomeConstants.js → DOCTOR_SIGNUP_SPECIALIZATIONS
  */
 const DOCTOR_SPECIALIZATION_OPTIONS = [
-  "General Physician",
-  "Family Medicine",
-  "Internal Medicine",
-  "Cardiologist",
-  "Dermatologist",
-  "Pediatrician",
-  "Neurologist",
-  "Orthopedic Surgeon",
-  "Psychiatrist",
-  "Gynecologist",
-  "ENT Specialist",
-  "Ophthalmologist",
-  "Urologist",
-  "Oncologist",
-  "Gastroenterologist",
-  "Pulmonologist",
-  "Endocrinologist",
-  "Nephrologist",
-  "Rheumatologist",
-  "Radiologist",
-  "Anesthesiologist",
-  "General Surgeon",
+  "General Handyman",
+  "Electrician",
+  "Plumber",
+  "Carpenter",
+  "Painter",
+  "Mason & Tiler",
+  "HVAC Technician",
+  "Welder",
+  "Roofer",
+  "Locksmith",
+  "Appliance Repair",
+  "Pest Control",
+  "Deep Cleaner",
+  "Gardener & Landscaper",
+  "Moving & Packing",
+  "Security System Installer",
+  "CCTV & Alarm Technician",
+  "Auto Mechanic",
+  "Steel Fabricator",
+  "Scaffold Worker",
+  "General Laborer",
+  "Glass & Aluminum Installer",
 ];
 
 function isValidDoctorSpecialization(value) {
